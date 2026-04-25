@@ -121,4 +121,4 @@ Returns backend status and model-loading state.
 
 ## Author
 -Shila Mitra
-Developed as a medical scan analysis project using deep learning and a web-based interface.
+
