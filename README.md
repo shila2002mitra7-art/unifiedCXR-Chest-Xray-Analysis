@@ -120,5 +120,5 @@ Returns backend status and model-loading state.
 - The backend is configured to load all available models automatically at startup.
 
 ## Author
-
+-Shila Mitra
 Developed as a medical scan analysis project using deep learning and a web-based interface.
